@@ -124,10 +124,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .text-link span { display: inline-block; margin-left: 6px; transition: transform .2s ease; }
 .text-link:hover span { transform: translate(3px,-3px); }
 
-.uzabal_image_puesta_tierra { 
-  margin-bottom: 20px;
-}
-
 .selector { color: white; background: var(--graphite); }
 .selector-grid { display: grid; grid-template-columns: 1fr .78fr; gap: 100px; align-items: center; }
 .selector-copy > p:not(.section-kicker) { color: #bfc9cc; max-width: 620px; }
@@ -185,7 +181,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .contact-grid { display: grid; grid-template-columns: .68fr 1.32fr; gap: 90px; align-items: start; }
 .contact-copy > p:not(.section-kicker) { color: var(--steel); }
 .contact-points { display: grid; gap: 13px; margin-top: 34px; font-size: 14px; }
-.contact-points span { display: flex; gap: 14px; padding-top: 13px; border-top: 1px solid var(--border); }
+.contact-points a { display: flex; gap: 14px; padding-top: 13px; border-top: 1px solid var(--border); color: var(--graphite); text-decoration: none; }
+.contact-points a:hover { color: var(--green-deep); }
 .contact-points b { color: var(--green-deep); font-family: var(--display); }
 .contact-form { padding: 38px; background: var(--soft); border: 1px solid var(--border); }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
@@ -324,3 +321,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Imagen de ejemplo del proceso (entregada por Felipe) */
+.process-figure { display: flex; justify-content: center; margin-top: 20px; }
+.process-figure img { display: block; width: min(1366px, 100%); height: auto; border-radius: 18px; }

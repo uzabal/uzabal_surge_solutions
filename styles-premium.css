@@ -422,8 +422,46 @@ body {
   background: var(--forest-dark);
 }
 
-.expertise-closing strong { color: #86e6b1; font-family: var(--display); font-size: clamp(22px, 2.4vw, 31px); line-height: 1.1; }
+.expertise-closing strong,
+.expertise-closing h3 { margin: 0 0 8px; color: #86e6b1; font-family: var(--display); font-size: clamp(22px, 2.4vw, 31px); line-height: 1.1; }
 .expertise-closing p { margin: 0; color: #d4dfda; }
+
+/* Figura circular de las cinco áreas de especialización */
+.specialty-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+  margin-top: 8px;
+}
+.specialty-figure > img {
+  width: min(720px, 100%);
+  height: auto;
+  border-radius: 20px;
+}
+.specialty-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 22px;
+  width: 100%;
+}
+.specialty-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border: 1px solid var(--premium-border);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--graphite);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color .2s ease, color .2s ease;
+}
+.specialty-links a:hover { border-color: rgba(7,95,58,.45); color: var(--forest); }
+.specialty-links span { color: var(--forest); font-family: var(--display); font-size: 11px; letter-spacing: .1em; }
 
 .statement-grid {
   grid-template-columns: 150px 1fr 290px;
@@ -699,6 +737,7 @@ body {
   font-size: 14px;
   line-height: 1.6;
 }
+.about-fact p + p { margin-top: 12px; }
 .about-values { margin-top: 28px; }
 .about-values ul {
   display: flex;
@@ -715,6 +754,30 @@ body {
   border-radius: 999px;
   color: rgba(255, 255, 255, .82);
   font-size: 13px;
+}
+.about-values ul.about-values-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 32px;
+  max-width: 860px;
+  margin: 14px auto 0;
+  text-align: left;
+}
+.about-values-list li {
+  padding: 10px 0;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.about-values-list strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #19b764;
+}
+@media (max-width: 700px) {
+  .about-values ul.about-values-list { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 900px) {
@@ -963,3 +1026,116 @@ body {
   }
 }
 
+
+/* Cómo trabajamos — proceso secuencial sobre verde corporativo */
+.process-section {
+  padding: 80px 0;
+  color: #fff;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(25, 183, 100, .09), transparent 32%),
+    radial-gradient(circle at 92% 88%, rgba(25, 183, 100, .07), transparent 34%),
+    var(--forest-dark);
+}
+.process-section h2, .process-section h3 { color: #fff; }
+.process-head { max-width: 900px; margin: 0 auto 30px; text-align: center; }
+.process-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 11px 24px;
+  border-radius: 999px;
+  background: var(--lime-soft);
+  color: var(--forest-dark);
+  font-family: var(--display);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.process-kicker::before, .process-kicker::after {
+  content: "";
+  width: 92px;
+  height: 1px;
+  background: rgba(255, 255, 255, .42);
+}
+.process-head h2 { margin: 20px 0 0; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.05; letter-spacing: -.035em; }
+
+.process-flow {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px;
+}
+.process-step { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: 40px; }
+.process-step:not(:last-child)::after {
+  content: "»»";
+  position: absolute;
+  top: 78px;
+  right: -24px;
+  color: var(--green);
+  font-family: var(--display);
+  font-size: 26px;
+  letter-spacing: -8px;
+  line-height: 1;
+}
+.process-step__num {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-family: var(--display);
+  font-size: 15px;
+  font-weight: 800;
+}
+.process-step__icon {
+  display: grid;
+  place-items: center;
+  width: 100px;
+  height: 100px;
+  border: 5px solid var(--forest-dark);
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(134, 230, 177, .5), 0 20px 40px rgba(0, 0, 0, .22);
+}
+.process-step__icon svg { width: 44px; height: 44px; fill: none; stroke: var(--forest-dark); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.process-step__body {
+  width: 100%;
+  min-height: 210px;
+  margin-top: 14px;
+  padding: 26px 22px;
+  border: 1px solid rgba(134, 230, 177, .45);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .035);
+  transition: background .25s ease, transform .25s ease;
+}
+.process-step:hover .process-step__body { background: rgba(25, 183, 100, .1); transform: translateY(-4px); }
+.process-step__body h3 { margin: 0 0 14px; font-size: 24px; }
+.process-step__body p { margin: 0; color: #d4dfda; font-size: 15px; line-height: 1.6; }
+.process-foot { display: flex; align-items: center; justify-content: center; gap: 26px; margin-top: 34px; }
+.process-foot span { width: 100px; height: 1px; background: rgba(134, 230, 177, .6); }
+.process-foot strong { font-family: var(--display); font-size: clamp(18px, 2.2vw, 26px); letter-spacing: -.01em; }
+
+@media (max-width: 1000px) {
+  .process-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 26px; }
+  .process-step:nth-child(2)::after { display: none; }
+  .process-step__body { min-height: 0; }
+}
+@media (max-width: 640px) {
+  .process-section { padding: 80px 0; }
+  .process-flow { grid-template-columns: 1fr; }
+  .process-step::after { display: none !important; }
+  .process-kicker::before, .process-kicker::after { width: 30px; }
+  .process-foot span { width: 30px; }
+}
+
+/* Imagen de ejemplo del proceso */
+.process-figure { margin-top: 26px; }
+.process-figure img { box-shadow: 0 30px 70px rgba(0, 0, 0, .25); }

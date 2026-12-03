@@ -27,8 +27,8 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/hero-industria-tormenta-rayos.webp" type="image/webp" media="(min-width: 801px)" fetchpriority="high">
   <link rel="preload" as="image" href="assets/hero-movil-tormenta-rayos.webp" type="image/webp" media="(max-width: 800px)" fetchpriority="high">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="styles-premium.css">
+  <link rel="stylesheet" href="styles.css?v=20261203">
+  <link rel="stylesheet" href="styles-premium.css?v=20261203">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=mail" />
 
   <script type="application/ld+json">
@@ -60,11 +60,13 @@
         <span class="sr-only">Abrir menú</span>
       </button>
       <nav class="nav-links" id="menu-principal" aria-label="Navegación principal">
+        <a href="#inicio" aria-label="Ir a la sección de inicio" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">Inicio</a>
+        <a href="#nosotros">Sobre nosotros</a>
         <a href="#productos">Productos</a>
-        <a href="#seleccion">Selección</a>
-        <a href="#ingenieria">Ingeniería</a>
-        <a href="#nosotros">Nosotros</a>
-        <a class="nav-cta" href="#contacto">Solicitar asesoramiento</a>
+        <a href="#proceso">Servicios de ingeniería</a>
+        <a href="#recursos-tecnicos">Recursos técnicos</a>
+        <a href="#contacto">Contacto</a>
+        <a class="nav-cta" href="#contacto">Solicitar cotización</a>
       </nav>
     </div>
   </header>
@@ -73,11 +75,11 @@
     <section class="hero">
       <div class="hero-grid container">
         <div class="hero-copy reveal">
-          <h1>Protección contra sobretensiones transitorias, <em>respaldada por ingeniería.</em></h1>
+          <h1>Protección contra sobretensiones transitorias, <em>respaldada por ingeniería</em></h1>
           <p class="hero-lead">Soluciones para limitar sobretensiones transitorias originadas por rayos y maniobras eléctricas, protegiendo instalaciones, equipos y procesos.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#contacto">Solicitar asesoramiento técnico</a>
-            <a class="button button-ghost" href="#productos">Ver productos AC <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="#productos">Ver productos</a>
+            <a class="button button-ghost" href="#proceso">Conocer nuestros servicios <span aria-hidden="true">↓</span></a>
           </div>
           <div class="trust-line">
             <span>Protección contra rayos – Puesta a tierra</span>
@@ -121,18 +123,25 @@
     <section class="section intro-strip expertise-section" id="ingenieria">
       <div class="container">
         <div class="expertise-heading reveal">
-          <p class="section-kicker">Nuestra especialidad</p>
-          <h2>Ingeniería integral para proteger instalaciones <span>frente al rayo y sus efectos.</span></h2>
-          <p>Somos especialistas en sistemas <b>de puesta a tierra y protección contra descargas atmosféricas.</b> Comercializamos dispositivos de protección contra sobretensiones y aportamos el criterio de ingeniería necesario para seleccionarlos, coordinarlos y aplicarlos correctamente.</p>
+          <p class="section-kicker">Nuestras especialidades</p>
+          <h2>Ingeniería aplicada a la protección eléctrica</h2>
+          <p>Ofrecemos soluciones especializadas en protección, seguridad y calidad eléctrica, integrando servicios de ingeniería, consultoría técnica y comercialización de productos. Nuestra capacidad profesional nos permite responder a las necesidades y exigencias de cada instalación, contribuyendo a su seguridad, confiabilidad y continuidad operativa.</p>
         </div>
 
-        <div class="uzabal_image_puesta_tierra" style="text-align: center;">
-          <img src="assets/uzabal_imagen_puesta_tierra.jpeg" alt="Imagen de puesta a tierra" width="500" style="display: block; margin: 0 auto;" />
+        <div class="specialty-figure reveal">
+          <img src="assets/uzabal_imagen_puesta_tierra.jpeg" alt="Figura circular con las cinco áreas de especialización de UZABAL Surge Solutions" width="1000" />
+          <nav class="specialty-links" aria-label="Áreas de especialización">
+            <a href="#proceso"><span>01</span> Puesta a tierra</a>
+            <a href="#proceso"><span>02</span> Descargas atmosféricas</a>
+            <a href="#productos"><span>03</span> Sobretensiones</a>
+            <a href="#proceso"><span>04</span> Equipotencialidad</a>
+            <a href="#recursos-tecnicos"><span>05</span> Seguridad y calidad</a>
+          </nav>
         </div>
 
         <div class="expertise-closing reveal">
-          <strong>No vendemos solamente un SPD.</strong>
-          <p>Integramos productos, mediciones y criterio de ingeniería para desarrollar soluciones de protección técnicamente coordinadas.</p>
+          <h3>Soluciones coordinadas para una protección efectiva</h3>
+          <p>Aplicamos criterios de ingeniería en la evaluación, selección y aplicación de tecnologías de protección eléctrica, considerando las características y condiciones de cada instalación.</p>
         </div>
       </div>
     </section>
@@ -142,7 +151,7 @@
         <div class="section-heading reveal">
           <div>
             <p class="section-kicker">Productos AC</p>
-            <h2>Protección coordinada en tres niveles.</h2>
+            <h2>Protección coordinada en tres niveles</h2>
           </div>
           <p>Cada nivel cumple una función dentro de un sistema coordinado. Explore las tres familias disponibles y acceda a su documentación aprobada.</p>
         </div>
@@ -167,7 +176,7 @@
             </div>
             <div class="product-info">
               <div class="product-meta"><span>Serie G20-A</span><span>LPZ 0B → LPZ 1</span></div>
-              <h3>Protección en el origen de la instalación.</h3>
+              <h3>Protección en el origen de la instalación</h3>
               <p>Diseñada para tableros principales expuestos a corrientes parciales de rayo y para la primera etapa de un sistema coordinado.</p>
               <dl class="spec-grid">
                 <div><dt>Iimp</dt><dd>25 / 50 kA</dd><small>10/350 µs</small></div>
@@ -189,7 +198,7 @@
             </div>
             <div class="product-info">
               <div class="product-meta"><span>Serie G20-C40</span><span>LPZ 1 → LPZ 2</span></div>
-              <h3>Protección en tableros principales y secundarios.</h3>
+              <h3>Protección en tableros principales y secundarios</h3>
               <p>Limita sobretensiones transitorias inducidas y de maniobra como segunda etapa de la protección coordinada.</p>
               <dl class="spec-grid">
                 <div><dt>In</dt><dd>20 kA</dd><small>8/20 µs</small></div>
@@ -211,7 +220,7 @@
             </div>
             <div class="product-info">
               <div class="product-meta"><span>Serie G2040-D10</span><span>LPZ 2 → LPZ 3</span></div>
-              <h3>Protección próxima a los equipos sensibles.</h3>
+              <h3>Protección próxima a los equipos sensibles</h3>
               <p>Reduce la sobretensión residual en tableros finales y completa el sistema coordinado de protección.</p>
               <dl class="spec-grid">
                 <div><dt>In</dt><dd>5 kA</dd><small>8/20 µs</small></div>
@@ -233,7 +242,7 @@
       <div class="container selector-grid">
         <div class="selector-copy reveal">
           <p class="section-kicker light">Selección orientativa</p>
-          <h2>Una solución correcta depende de la instalación.</h2>
+          <h2>Una solución correcta depende de la instalación</h2>
           <p>Seleccione la ubicación que desea proteger para visualizar el nivel que normalmente corresponde como orientación inicial.</p>
           <div class="selector-options" role="group" aria-label="Ubicación del dispositivo">
             <button class="selector-option active" data-choice="entrada"><span>01</span> Entrada o tablero principal</button>
@@ -253,66 +262,67 @@
       </div>
     </section>
 
-    <section class="section guide-section">
+    <section class="section guide-section" id="recursos-tecnicos">
       <div class="container guide-card reveal">
         <div class="guide-mark"><span>PDF</span><b>REV. 01</b></div>
         <div>
           <p class="section-kicker">Documento técnico</p>
-          <h2>Una instalación correcta es parte de la protección.</h2>
+          <h2>Una instalación correcta es parte de la protección</h2>
           <p>Consulte los criterios básicos de ubicación, conexión, coordinación y respaldo para las series G20-A, G20-C40 y G2040-D10.</p>
         </div>
         <a class="button button-dark" href="assets/USS_Guia_Rapida_Instalacion_Rev01_Final_Nov2026.pdf" target="_blank" rel="noopener">Descargar guía rápida <span>↓</span></a>
       </div>
     </section>
 
-    <section class="section process-section">
+    <section class="section process-section" id="proceso">
       <div class="container">
-        <div class="process-intro reveal"><p class="section-kicker">Proceso consultivo</p><h2>De la necesidad a una solución técnicamente documentada.</h2></div>
-        <ol class="process-list reveal">
-          <li><span>01</span><div><h3>Evaluamos</h3><p>Identificamos la instalación, los equipos expuestos y las condiciones del sistema.</p></div></li>
-          <li><span>02</span><div><h3>Definimos</h3><p>Seleccionamos los productos, las mediciones o los estudios técnicamente adecuados.</p></div></li>
-          <li><span>03</span><div><h3>Documentamos</h3><p>Proporcionamos fichas, guías y criterios para la aplicación.</p></div></li>
-          <li><span>04</span><div><h3>Acompañamos</h3><p>Brindamos orientación y soporte técnico para la implementación.</p></div></li>
-        </ol>
+        <div class="process-head reveal">
+          <span class="process-kicker">Cómo trabajamos</span>
+          <h2>De la evaluación técnica a la solución adecuada</h2>
+        </div>
+
+        <div class="process-figure reveal">
+          <img src="assets/como-trabajamos-ejemplo.png" alt="Esquema de ejemplo de Felipe: cuatro etapas del proceso de trabajo — Evaluamos, Definimos, Documentamos y Acompañamos" width="1260" height="600" />
+        </div>
       </div>
     </section>
 
-    <section class="section about" id="nosotros">
+    <section class="section about" style="margin-top: -150px;" id="nosotros">
       <div class="container about-grid">
         <div class="about-copy reveal">
           <p class="section-kicker light">Uzabal Surge Solutions</p>
-          <h2>Ingeniería que protege.<br>Confianza que permanece.</h2>
-          <p>Integramos productos documentados, criterio de ingeniería y acompañamiento técnico para seleccionar y aplicar soluciones de protección eléctrica.</p>
-          <p class="about-note">Nuestra prioridad es orientar cada decisión con información técnica clara, responsable y verificable.</p>
+          <h2>Ingeniería que protege, confianza que permanece</h2>
 
-          <!-- Contenido institucional del Manual Integral de Identidad v1.1 -->
           <div class="about-facts">
             <div class="about-fact">
-              <span>Origen</span>
-              <p>Uzabal nace al identificar, durante el trabajo profesional en protección eléctrica, que muchas instalaciones estaban expuestas a sobretensiones y descargas atmosféricas mientras el mercado local presentaba disponibilidad limitada de soluciones especializadas y de orientación técnica para seleccionarlas correctamente.</p>
+              <span>Quiénes somos</span>
+              <p>Somos una empresa especializada en protección eléctrica. Combinamos experiencia profesional, conocimientos de ingeniería y productos de calidad para brindar soluciones seguras y confiables.</p>
+              <p>Orientamos a nuestros clientes en la selección de productos mediante criterios de ingeniería y asesoramiento especializado, atendiendo a las exigencias de cada instalación.</p>
+              <p>Nuestro compromiso es construir relaciones de confianza basadas en la calidad, el conocimiento y la responsabilidad profesional.</p>
             </div>
             <div class="about-fact">
-              <span>Propósito</span>
-              <p>Transformar conocimiento de ingeniería en soluciones especializadas y confiables que contribuyan a proteger instalaciones, equipos y procesos.</p>
+              <span>Nuestra historia</span>
+              <p>Uzabal Surge Solutions nace de la experiencia profesional en el ámbito de la protección eléctrica y de la identificación de una necesidad en el mercado local: contar con soluciones especializadas frente a sobretensiones y descargas atmosféricas, acompañadas de asesoramiento técnico para su correcta selección y aplicación.</p>
+              <p>Esta iniciativa surge con la convicción de que el conocimiento de ingeniería es fundamental para garantizar una adecuada protección de las instalaciones, los equipos y los procesos.</p>
             </div>
             <div class="about-fact">
               <span>Misión</span>
-              <p>Brindar soluciones de protección eléctrica mediante productos especializados, consultoría y acompañamiento técnico, orientando su selección y aplicación con criterios de ingeniería.</p>
+              <p>Brindar soluciones especializadas de protección eléctrica mediante la comercialización de productos, servicios de consultoría y asesoramiento técnico, contribuyendo a la seguridad, confiabilidad y continuidad operativa de las instalaciones de nuestros clientes.</p>
             </div>
             <div class="about-fact">
               <span>Visión</span>
-              <p>Consolidar una marca regional reconocida por su especialización, responsabilidad técnica y capacidad para convertir conocimiento de ingeniería en soluciones prácticas de protección.</p>
+              <p>Ser una empresa referente en protección eléctrica a nivel nacional y regional, reconocida por su especialización, excelencia técnica y compromiso con sus clientes.</p>
             </div>
           </div>
+
           <div class="about-values">
-            <span>Valores rectores</span>
-            <ul>
-              <li>Rigor técnico</li>
-              <li>Responsabilidad</li>
-              <li>Confiabilidad</li>
-              <li>Claridad</li>
-              <li>Acompañamiento</li>
-              <li>Mejora continua</li>
+            <span>Nuestros valores</span>
+            <ul class="about-values-list">
+              <li><strong>Calidad</strong> Orientamos nuestras soluciones hacia la seguridad y la confiabilidad.</li>
+              <li><strong>Responsabilidad profesional</strong> Actuamos con rigurosidad y criterio técnico.</li>
+              <li><strong>Integridad</strong> Promovemos relaciones comerciales transparentes y responsables.</li>
+              <li><strong>Compromiso</strong> Atendemos las necesidades de nuestros clientes con profesionalismo.</li>
+              <li><strong>Confianza</strong> Construimos relaciones comerciales sólidas y duraderas.</li>
             </ul>
           </div>
           <a class="text-link light-link" href="#contacto">Conversemos sobre su instalación <span>↗</span></a>
@@ -324,12 +334,12 @@
       <div class="container contact-grid">
         <div class="contact-copy reveal">
           <p class="section-kicker">Contacto</p>
-          <h2>Conversemos sobre su instalación.</h2>
+          <h2>Conversemos sobre su instalación</h2>
           <p>Comparta los datos básicos de su necesidad para preparar una orientación inicial.</p>
           <div class="contact-points">
-            <span><b>01</b> Producto o servicio de interés</span>
-            <span><b>02</b> Características de la instalación</span>
-            <span><b>03</b> Equipos que desea proteger</span>
+            <a href="#contact-form"><b>01</b> Producto o servicio de interés</a>
+            <a href="#contact-form"><b>02</b> Características de la instalación</a>
+            <a href="#contact-form"><b>03</b> Equipos que desea proteger</a>
           </div>
           <div class="contact-emails">
             <p>También puede contactarnos directamente a través de los siguientes correos:</p>
@@ -352,8 +362,8 @@
           </div>
           <label>Describa brevemente su necesidad<textarea name="mensaje" rows="4" required></textarea></label>
           <div class="form-footer">
-            <p>Formulario de demostración. El canal de envío se habilitará cuando se aprueben los datos de contacto definitivos.</p>
-            <button class="button button-dark" type="submit">Preparar consulta <span>↗</span></button>
+            <p>Al enviar, se abrirá su correo con la consulta lista para enviar a ventas@uzabal.com.</p>
+            <button class="button button-dark" type="submit">Enviar consulta <span>↗</span></button>
           </div>
           <div class="form-status" id="form-status" role="status" hidden></div>
         </form>
@@ -364,7 +374,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand"><img src="assets/logo-uzabal.png" alt="Uzabal Surge Solutions"><p>Ingeniería que protege.<br>Confianza que permanece.</p></div>
-      <div><h3>Navegación</h3><a href="#productos">Productos</a><a href="#seleccion">Selección</a><a href="#ingenieria">Ingeniería</a><a href="#nosotros">Nosotros</a></div>
+      <div><h3>Navegación</h3><a href="#inicio">Inicio</a><a href="#nosotros">Sobre nosotros</a><a href="#productos">Productos</a><a href="#proceso">Servicios de ingeniería</a><a href="#recursos-tecnicos">Recursos técnicos</a><a href="#contacto">Contacto</a></div>
       <div><h3>Documentación</h3><a href="assets/USS_Guia_Rapida_Instalacion_Rev01_Final_Nov2026.pdf" target="_blank" rel="noopener">Guía rápida</a><a href="#productos">Fichas técnicas</a><a href="#contacto">Asesoramiento</a></div>
       <div class="footer-note"><span>AC PROTECTION</span><p>La selección de un SPD requiere evaluar las condiciones específicas de la instalación. La información del sitio es orientativa.</p></div>
     </div>

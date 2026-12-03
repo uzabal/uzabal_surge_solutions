@@ -94,7 +94,21 @@ form?.addEventListener('submit', event => {
     form.reportValidity();
     return;
   }
+  const data = new FormData(form);
+  const subject = 'Consulta desde la web — UZABAL SURGE SOLUTIONS';
+  const body = [
+    'Nombre y apellido: ' + (data.get('nombre') || ''),
+    'Empresa: ' + (data.get('empresa') || 'No indicada'),
+    'Correo electrónico: ' + (data.get('correo') || ''),
+    'Producto o servicio: ' + (data.get('interes') || ''),
+    '',
+    'Consulta:',
+    data.get('mensaje') || ''
+  ].join('\n');
+
+  window.location.href = 'mailto:ventas@uzabal.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
   formStatus.hidden = false;
-  formStatus.textContent = 'Consulta preparada correctamente. Este formulario es una demostración y todavía no envía información.';
+  formStatus.textContent = 'Se abrió su correo con la consulta preparada. Confirme el envío allí.';
   formStatus.focus?.();
 });
