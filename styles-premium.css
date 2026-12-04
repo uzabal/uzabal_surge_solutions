@@ -959,6 +959,7 @@ body {
 
   .showcase-products {
     grid-template-columns: 1fr;
+    gap: 18px;
   }
 
   .showcase-product,
@@ -979,7 +980,7 @@ body {
   .showcase-type {
     grid-column: 2;
     grid-row: 1;
-    margin: 0 0 -8px;
+    margin: 0 0 6px;
   }
 
   .showcase-image,
@@ -1139,3 +1140,33 @@ body {
 /* Imagen de ejemplo del proceso */
 .process-figure { margin-top: 26px; }
 .process-figure img { box-shadow: 0 30px 70px rgba(0, 0, 0, .25); }
+
+/* Recursos técnicos */
+.guide-card h3 { margin: 8px 0 10px; font-family: var(--display); font-size: clamp(26px, 2.8vw, 38px); line-height: 1.1; }
+.resource-card { border-color: var(--premium-border); box-shadow: 0 14px 36px rgba(17, 39, 31, .06); }
+
+/* Servicios de ingeniería */
+.services-section { background: #fff; }
+.services-grid { gap: 16px; }
+.service-card { border-color: var(--premium-border); border-radius: 20px; box-shadow: 0 16px 40px rgba(17, 39, 31, .06); transition: transform .24s ease, box-shadow .24s ease; }
+.service-card:hover { transform: translateY(-4px); box-shadow: 0 26px 50px rgba(17, 39, 31, .12); }
+.methodology { border-color: var(--premium-border); background: var(--lime-soft); }
+
+/* Servicios de ingeniería — ajuste premium sin cambiar paleta */
+.services-list { border-top-color: var(--premium-border); }
+.service-row { border-bottom-color: var(--premium-border); }
+.service-row__content h3 { font-weight: 600; letter-spacing: -.02em; }
+
+/* Ajuste global de legibilidad —_step 9_ */
+.section-kicker { font-size: 13px; }
+.hero-lead { font-size: 19px; max-width: 620px; }
+.trust-line { font-size: 13px; }
+.tab-list strong { font-size: 27px; }
+.tab-list span, .product-meta { font-size: 12px; }
+.section-heading > p, .expertise-heading > p:last-child, .selector-copy > p:not(.section-kicker) { font-size: 16px; max-width: 540px; }
+.product-info > p { font-size: 16px; }
+.process-step__body p { font-size: 16px; }
+.about-fact p, .about-values-list li { font-size: 15px; }
+.resource-card p { font-size: 15px; }
+.contact-form label { font-size: 14px; }
+.form-footer p { font-size: 13px; }

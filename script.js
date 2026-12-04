@@ -95,8 +95,10 @@ form?.addEventListener('submit', event => {
     return;
   }
   const data = new FormData(form);
-  const subject = 'Consulta desde la web — UZABAL SURGE SOLUTIONS';
-  const body = [
+  const whatsappNumber = '595983835222';
+  const message = [
+    'Consulta desde la web — UZABAL SURGE SOLUTIONS',
+    '',
     'Nombre y apellido: ' + (data.get('nombre') || ''),
     'Empresa: ' + (data.get('empresa') || 'No indicada'),
     'Correo electrónico: ' + (data.get('correo') || ''),
@@ -106,9 +108,10 @@ form?.addEventListener('submit', event => {
     data.get('mensaje') || ''
   ].join('\n');
 
-  window.location.href = 'mailto:ventas@uzabal.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  const whatsappUrl = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(message);
+  window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
 
   formStatus.hidden = false;
-  formStatus.textContent = 'Se abrió su correo con la consulta preparada. Confirme el envío allí.';
+  formStatus.textContent = 'Se abrió WhatsApp con la consulta preparada. Revísela y envíela allí.';
   formStatus.focus?.();
 });

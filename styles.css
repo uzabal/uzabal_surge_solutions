@@ -132,7 +132,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .selector-option span { color: #718086; font-family: var(--display); }
 .selector-option:hover, .selector-option.active { color: var(--green); padding-left: 10px; }
 .recommendation { position: relative; min-height: 520px; padding: 40px; color: var(--graphite); background: white; overflow: hidden; }
-.recommendation::after { content: ""; position: absolute; width: 260px; height: 260px; right: -130px; bottom: -130px; border-radius: 50%; border: 1px solid var(--light); box-shadow: 0 0 0 50px #f8faf9, 0 0 0 100px #fbfcfb; }
 .rec-top { display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 18px; font-size: 11px; text-transform: uppercase; letter-spacing: .12em; }
 .rec-top b { color: var(--green-deep); }
 .rec-lpz { margin: 34px 0 18px; color: var(--green-deep); font-family: var(--display); font-size: 28px; font-weight: 800; line-height: 1; letter-spacing: .02em; }
@@ -325,3 +324,56 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 /* Imagen de ejemplo del proceso (entregada por Felipe) */
 .process-figure { display: flex; justify-content: center; margin-top: 20px; }
 .process-figure img { display: block; width: min(1366px, 100%); height: auto; border-radius: 18px; }
+
+/* Recursos técnicos — tarjetas de documentación */
+.resource-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 28px; }
+.resource-card { display: flex; flex-direction: column; gap: 10px; padding: 28px; border: 1px solid var(--border); border-radius: 18px; background: #fff; }
+.resource-card__tag { color: var(--green-deep); font-family: var(--display); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.resource-card h3 { margin: 0; font-family: var(--display); font-size: 26px; }
+.resource-card p { margin: 0; color: var(--steel); font-size: 14px; }
+.resource-card .text-link { margin-top: auto; }
+@media (max-width: 800px) { .resource-grid { grid-template-columns: 1fr; } }
+
+/* Servicios de ingeniería */
+.services-section { background: var(--soft); }
+.services-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.service-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--border); border-radius: 18px; background: #fff; }
+.service-card img { width: 100%; height: 132px; object-fit: cover; }
+.service-card__body { display: flex; flex-direction: column; gap: 8px; padding: 20px; }
+.service-card__body > span { color: var(--green-deep); font-family: var(--display); font-size: 12px; font-weight: 800; letter-spacing: .12em; }
+.service-card h3 { margin: 0; font-family: var(--display); font-size: 18px; line-height: 1.2; }
+.service-card p { margin: 0; color: var(--steel); font-size: 13px; line-height: 1.45; }
+.methodology { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 28px; padding: 28px 32px; border: 1px solid var(--border); border-radius: 18px; background: #fff; }
+.methodology h3 { margin: 0 0 6px; font-family: var(--display); font-size: 24px; }
+.methodology p { margin: 0; color: var(--steel); }
+@media (max-width: 1000px) { .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .services-grid { grid-template-columns: 1fr; } .methodology { flex-direction: column; align-items: flex-start; } }
+
+/* Servicios de ingeniería — lista editorial con miniaturas compactas */
+.services-list { border-top: 1px solid var(--border); }
+.service-row {
+  display: grid;
+  grid-template-columns: 300px 48px minmax(0, 1fr);
+  align-items: center;
+  gap: 30px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+.service-row__thumb {
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--soft);
+}
+.service-row__thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.service-row:hover .service-row__thumb img { transform: scale(1.04); }
+.service-row__index { color: var(--green-deep); font-family: var(--display); font-size: 26px; font-weight: 800; letter-spacing: -.02em; }
+.service-row__content h3 { margin: 0 0 8px; font-family: var(--display); font-size: 24px; line-height: 1.2; }
+.service-row__content p { margin: 0; max-width: 64ch; color: var(--steel); font-size: 15px; line-height: 1.5; }
+@media (max-width: 700px) {
+  .service-row { grid-template-columns: 200px minmax(0, 1fr); gap: 18px; }
+  .service-row__thumb { width: 200px; height: 200px; }
+  .service-row__index { display: none; }
+  .service-row__content h3 { font-size: 18px; }
+}
