@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://uzabal.github.io/uzabal_surge_solutions/sitemap.xml
+Sitemap: https://uzabal.com/sitemap.xml

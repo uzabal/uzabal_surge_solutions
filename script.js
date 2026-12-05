@@ -95,7 +95,7 @@ form?.addEventListener('submit', event => {
     return;
   }
   const data = new FormData(form);
-  const whatsappNumber = '595983835222';
+  const whatsappNumber = '595984423617';
   const message = [
     'Consulta desde la web — UZABAL SURGE SOLUTIONS',
     '',
