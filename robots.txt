@@ -1,5 +1,5 @@
 # UZABAL SURGE SOLUTIONS — robots.txt
-# URL derivada del remoto de GitHub. Cambiarla si se usa dominio propio.
+# URL con dominio propio.
 User-agent: *
 Allow: /
 
